@@ -1,0 +1,5 @@
+---
+# https://github.com/apps/settings
+repository:
+  description: The organization's README.md, providing an overview of our projects and initiatives.
+  topics: markdown, readme, organization
